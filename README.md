@@ -4,6 +4,8 @@ Adaptaviz aide à comparer les conditions climatiques de 26 cultures dans 714 pe
 
 **Portée du résultat.** Un point GPS ou le centre d’une commune sélectionne une région. L’indice régional ne prédit ni le rendement ni la viabilité d’une parcelle. Une réserve utile locale et une dose d’irrigation peuvent modifier le bilan hydrique. La lecture du pH dans le comparateur reste indépendante du score.
 
+[Accéder à adaptaviz.org](https://adaptaviz.org/)
+
 ![Atlas du blé tendre, scénario SSP2-4.5 en 2040–2059](docs/atlas.png)
 
 [Interface mobile](docs/mobile.png) · [Comparateur](docs/comparateur.png) · [Méthode](docs/methode.md) · [Audit du hackathon](docs/audit-historique.md) · [Rapport des indices](docs/qualite-indices.csv) · [Confrontation aux rendements](docs/validation.md) · [Planches botaniques](docs/illustrations.md)

@@ -4,6 +4,7 @@ on:
     branches: [main]
 permissions:
   contents: read
+
 jobs:
   deploy_scw:
     runs-on: ubuntu-latest
@@ -13,10 +14,23 @@ jobs:
         with:
           node-version: 22
           cache: npm
-      - run: npm ci && npm test && node scripts/validate.js --check && node scripts/quality.js --check
-      - run: docker build -t rg.fr-par.scw.cloud/my-services/adaptaviz-fr:latest -f Dockerfile.prod .
+      - run: npm ci
+      - run: npm test
+      - run: node scripts/validate.js --check
+      - run: node scripts/quality.js --check
+      - uses: docker/setup-buildx-action@v3
       - name: Connexion à Scaleway
-        env:
-          SCW_SECRET_KEY: ${{ secrets.SCW_SECRET_KEY }}
-        run: printf '%s' "$SCW_SECRET_KEY" | docker login rg.fr-par.scw.cloud -u nologin --password-stdin
-      - run: docker push rg.fr-par.scw.cloud/my-services/adaptaviz-fr:latest
+        uses: docker/login-action@v3
+        with:
+          registry: rg.fr-par.scw.cloud
+          username: nologin
+          password: ${{ secrets.SCW_SECRET_KEY }}
+      - name: Construire et publier l’image
+        uses: docker/build-push-action@v6
+        with:
+          context: .
+          file: ./Dockerfile.prod
+          push: true
+          tags: rg.fr-par.scw.cloud/my-services/adaptaviz-fr:latest
+          cache-from: type=gha
+          cache-to: type=gha,mode=max

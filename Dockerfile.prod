@@ -1,5 +1,7 @@
 FROM node:22-alpine AS builder
 WORKDIR /app
+RUN chown node:node /app
+USER node
 COPY package.json package-lock.json ./
 RUN npm ci --no-fund --no-audit
 COPY vite.config.js ./
@@ -7,7 +9,9 @@ COPY web ./web
 RUN npm run build
 
 FROM caddy:2.11-alpine
+RUN chown -R nobody:nobody /config /data
 COPY Caddyfile /etc/caddy/Caddyfile
 COPY --from=builder /app/dist /srv
+USER nobody
 EXPOSE 3000
 CMD ["caddy","run","--config","/etc/caddy/Caddyfile","--adapter","caddyfile"]
