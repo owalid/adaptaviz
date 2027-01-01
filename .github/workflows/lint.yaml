@@ -1,15 +1,28 @@
-name: Lint
-
-on: ['pull_request']
+name: Vérification Adaptaviz
+on: [pull_request, workflow_dispatch]
+permissions:
+  contents: read
 jobs:
-  js-lint:
+  verify:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout
-        uses: actions/checkout@v2
-      
-      - name: Install dependecies
-        run: yarn install --immutable --immutable-cache --check-cache
-
-      - name: Run ESLint
-        run: yarn run lint
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: requirements-data.txt
+      - run: npm ci
+      - run: python -m pip install -r requirements-data.txt
+      - run: npm run lint
+      - run: python -m unittest discover -s tests
+      - run: npm test
+      - run: node scripts/validate.js --check
+      - run: node scripts/quality.js --check
+      - run: npm run build
+      - run: npx playwright install --with-deps chromium
+      - run: npm run test:ui

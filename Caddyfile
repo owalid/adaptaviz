@@ -1,0 +1,12 @@
+:3000 {
+	root * /srv
+	encode zstd gzip
+	header X-Content-Type-Options nosniff
+	header Referrer-Policy no-referrer
+
+	@immutable path /assets/*
+	header @immutable Cache-Control "public, max-age=31536000, immutable"
+	@mutable path / /index.html /data/* /mark.svg /adaptaviz.svg
+	header @mutable Cache-Control "no-cache"
+	file_server
+}

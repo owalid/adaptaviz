@@ -1,28 +1,13 @@
-FROM node:17.2-alpine
-
-RUN apk update
-
-ARG user=app_user
-ARG home=/home/$user
-RUN mkdir -p $home
-RUN addgroup -S app_group && adduser -S app_user -G app_group
-WORKDIR $home
-
-USER $user
-
-COPY --chown=$user . $home
-
-RUN rm -rf /home/app/score
-
-ENV HOST 0.0.0.0
-ENV NUXT_HOST 0.0.0.0
-ENV NODE_OPTIONS --max-old-space-size=5120 --openssl-legacy-provider
-ENV NPM_CONFIG_PRODUCTION false
-ENV NUXT_BASE_API_URL https://www.adaptaviz.fr/api
-
-RUN npm install
+FROM node:22-alpine AS builder
+WORKDIR /app
+COPY package.json package-lock.json ./
+RUN npm ci --no-fund --no-audit
+COPY vite.config.js ./
+COPY web ./web
 RUN npm run build
 
-USER $user
-
-CMD ["npm", "start"]
+FROM caddy:2.11-alpine
+COPY Caddyfile /etc/caddy/Caddyfile
+COPY --from=builder /app/dist /srv
+EXPOSE 3000
+CMD ["caddy","run","--config","/etc/caddy/Caddyfile","--adapter","caddyfile"]
