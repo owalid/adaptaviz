@@ -1,0 +1,9 @@
+**
+!Dockerfile
+!Dockerfile.prod
+!Caddyfile
+!vite.config.js
+!package.json
+!package-lock.json
+!web/
+!web/**

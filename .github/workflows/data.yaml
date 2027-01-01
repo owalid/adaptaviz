@@ -1,0 +1,38 @@
+name: Vérifier les sources et préparer les données
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: npm ci
+      - run: python -m pip install -r requirements-data.txt
+      - run: npm run data:refresh
+      - run: git diff --stat
+      - uses: actions/upload-artifact@v4
+        with:
+          name: donnees-adaptaviz
+          path: |
+            web/public/data
+            data/
+            docs/validation.csv
+            docs/erreurs-departements.csv
+            docs/mais-campagnes.csv
+            docs/validation-v4.csv
+            docs/erreurs-departements-v4.csv
+            docs/validation-v3.csv
+            docs/erreurs-departements-v3.csv
+            docs/extremes-sources.json
+            docs/stress-sources.json
+            docs/cckp-sources.json
+            docs/qualite-indices.csv

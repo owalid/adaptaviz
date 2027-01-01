@@ -1,14 +1,7 @@
-version: '3'
-
 services:
   app:
-    build:
-      context: .
+    build: .
     volumes:
-      - .:/home/app
-      - adaptaviz_node_modules:/home/app/node_modules
+      - ./web:/app/web:ro
     ports:
-      - 3000:3000
-
-volumes:
-  adaptaviz_node_modules:
+      - '127.0.0.1:3000:3000'

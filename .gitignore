@@ -92,3 +92,8 @@ sw.*
 
 # Vim swap files
 *.swp
+
+.venv/
+.cache/
+test-results/
+playwright-report/

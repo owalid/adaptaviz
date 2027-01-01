@@ -1,0 +1,877 @@
+{
+  "crops": {
+    "ble-dur": {
+      "mm": 44,
+      "passes": 1,
+      "share": 21
+    },
+    "ble-tendre": {
+      "mm": 41,
+      "passes": 1,
+      "share": 3
+    },
+    "colza": {
+      "mm": 34,
+      "passes": 1,
+      "share": 5
+    },
+    "feve": {
+      "mm": null,
+      "passes": null,
+      "share": 1
+    },
+    "lin": {
+      "mm": null,
+      "passes": null,
+      "share": 3
+    },
+    "mais": {
+      "mm": 126,
+      "passes": 5,
+      "share": 31
+    },
+    "pois": {
+      "mm": 45,
+      "passes": 2,
+      "share": 3
+    },
+    "pomme-de-terre": {
+      "mm": 95,
+      "passes": 4,
+      "share": 34
+    },
+    "soja": {
+      "mm": 100,
+      "passes": 4,
+      "share": 36
+    },
+    "sorgho": {
+      "mm": null,
+      "passes": null,
+      "share": 5
+    },
+    "tournesol": {
+      "mm": null,
+      "passes": null,
+      "share": 1
+    }
+  },
+  "history": {
+    "crops": {
+      "ble-dur": {
+        "mm": 43.5,
+        "passes": 1.5,
+        "share": 19.2
+      },
+      "ble-tendre": {
+        "mm": 50.1,
+        "passes": 1.8,
+        "share": 2.7
+      },
+      "colza": {
+        "mm": null,
+        "passes": null,
+        "share": 1.5
+      },
+      "feve": {
+        "mm": null,
+        "passes": null,
+        "share": 1.2
+      },
+      "lin": {
+        "mm": null,
+        "passes": null,
+        "share": 3.8
+      },
+      "mais": {
+        "mm": 152.6,
+        "passes": 5.6,
+        "share": 31.5
+      },
+      "orge": {
+        "mm": 40.5,
+        "passes": 1.2,
+        "share": 2.6
+      },
+      "pois": {
+        "mm": 38.3,
+        "passes": 1.3,
+        "share": 3.7
+      },
+      "pomme-de-terre": {
+        "mm": 139.5,
+        "passes": 5.6,
+        "share": 37
+      },
+      "soja": {
+        "mm": 136.5,
+        "passes": 4.6,
+        "share": 39.6
+      },
+      "tournesol": {
+        "mm": 67.4,
+        "passes": 1.9,
+        "share": 3.3
+      }
+    },
+    "departments": {
+      "01": "Rhône-Alpes",
+      "02": "Picardie",
+      "03": "Auvergne",
+      "04": "Provence-Alpes-Côte d'Azur",
+      "05": "Provence-Alpes-Côte d'Azur",
+      "06": "Provence-Alpes-Côte d'Azur",
+      "07": "Rhône-Alpes",
+      "08": "Champagne-Ardenne",
+      "09": "Midi-Pyrénées",
+      "10": "Champagne-Ardenne",
+      "11": "Languedoc-Roussillon",
+      "12": "Midi-Pyrénées",
+      "13": "Provence-Alpes-Côte d'Azur",
+      "14": "Basse-Normandie",
+      "15": "Auvergne",
+      "16": "Poitou-Charentes",
+      "17": "Poitou-Charentes",
+      "18": "Centre",
+      "19": "Limousin",
+      "21": "Bourgogne",
+      "22": "Bretagne",
+      "23": "Limousin",
+      "24": "Aquitaine",
+      "25": "Franche-Comté",
+      "26": "Rhône-Alpes",
+      "27": "Haute-Normandie",
+      "28": "Centre",
+      "29": "Bretagne",
+      "2A": "Corse",
+      "2B": "Corse",
+      "30": "Languedoc-Roussillon",
+      "31": "Midi-Pyrénées",
+      "32": "Midi-Pyrénées",
+      "33": "Aquitaine",
+      "34": "Languedoc-Roussillon",
+      "35": "Bretagne",
+      "36": "Centre",
+      "37": "Centre",
+      "38": "Rhône-Alpes",
+      "39": "Franche-Comté",
+      "40": "Aquitaine",
+      "41": "Centre",
+      "42": "Rhône-Alpes",
+      "43": "Auvergne",
+      "44": "Pays de la Loire",
+      "45": "Centre",
+      "46": "Midi-Pyrénées",
+      "47": "Aquitaine",
+      "48": "Languedoc-Roussillon",
+      "49": "Pays de la Loire",
+      "50": "Basse-Normandie",
+      "51": "Champagne-Ardenne",
+      "52": "Champagne-Ardenne",
+      "53": "Pays de la Loire",
+      "54": "Lorraine",
+      "55": "Lorraine",
+      "56": "Bretagne",
+      "57": "Lorraine",
+      "58": "Bourgogne",
+      "59": "Nord-Pas-de-Calais",
+      "60": "Picardie",
+      "61": "Basse-Normandie",
+      "62": "Nord-Pas-de-Calais",
+      "63": "Auvergne",
+      "64": "Aquitaine",
+      "65": "Midi-Pyrénées",
+      "66": "Languedoc-Roussillon",
+      "67": "Alsace",
+      "68": "Alsace",
+      "69": "Rhône-Alpes",
+      "70": "Franche-Comté",
+      "71": "Bourgogne",
+      "72": "Pays de la Loire",
+      "73": "Rhône-Alpes",
+      "74": "Rhône-Alpes",
+      "75": "Île-de-France",
+      "76": "Haute-Normandie",
+      "77": "Île-de-France",
+      "78": "Île-de-France",
+      "79": "Poitou-Charentes",
+      "80": "Picardie",
+      "81": "Midi-Pyrénées",
+      "82": "Midi-Pyrénées",
+      "83": "Provence-Alpes-Côte d'Azur",
+      "84": "Provence-Alpes-Côte d'Azur",
+      "85": "Pays de la Loire",
+      "86": "Poitou-Charentes",
+      "87": "Limousin",
+      "88": "Lorraine",
+      "89": "Bourgogne",
+      "90": "Franche-Comté",
+      "91": "Île-de-France",
+      "92": "Île-de-France",
+      "93": "Île-de-France",
+      "94": "Île-de-France",
+      "95": "Île-de-France"
+    },
+    "regions": {
+      "Alsace": {
+        "ble-tendre": {
+          "mm": null,
+          "passes": null,
+          "share": 9.2
+        },
+        "mais": {
+          "mm": null,
+          "passes": null,
+          "share": 26.9
+        }
+      },
+      "Aquitaine": {
+        "feve": {
+          "mm": null,
+          "passes": null,
+          "share": 0
+        },
+        "mais": {
+          "mm": 164.8,
+          "passes": 6.3,
+          "share": 44.3
+        },
+        "soja": {
+          "mm": 99.2,
+          "passes": 3.6,
+          "share": 44.7
+        },
+        "tournesol": {
+          "mm": null,
+          "passes": null,
+          "share": 9.8
+        }
+      },
+      "Auvergne": {
+        "ble-tendre": {
+          "mm": null,
+          "passes": null,
+          "share": 4.1
+        },
+        "colza": {
+          "mm": null,
+          "passes": null,
+          "share": 0.5
+        },
+        "mais": {
+          "mm": 170.4,
+          "passes": 6.7,
+          "share": 46.2
+        },
+        "tournesol": {
+          "mm": null,
+          "passes": null,
+          "share": 1.8
+        }
+      },
+      "Basse-Normandie": {
+        "ble-tendre": {
+          "mm": null,
+          "passes": null,
+          "share": 0
+        },
+        "colza": {
+          "mm": null,
+          "passes": null,
+          "share": 0
+        },
+        "feve": {
+          "mm": null,
+          "passes": null,
+          "share": 0
+        },
+        "orge": {
+          "mm": null,
+          "passes": null,
+          "share": 3
+        },
+        "pois": {
+          "mm": null,
+          "passes": null,
+          "share": 0
+        }
+      },
+      "Bourgogne": {
+        "ble-tendre": {
+          "mm": null,
+          "passes": null,
+          "share": 0
+        },
+        "colza": {
+          "mm": null,
+          "passes": null,
+          "share": 0
+        },
+        "lin": {
+          "mm": null,
+          "passes": null,
+          "share": 8.2
+        },
+        "mais": {
+          "mm": null,
+          "passes": null,
+          "share": 18
+        },
+        "orge": {
+          "mm": null,
+          "passes": null,
+          "share": 0
+        },
+        "pois": {
+          "mm": null,
+          "passes": null,
+          "share": 0.5
+        },
+        "soja": {
+          "mm": null,
+          "passes": null,
+          "share": 4.1
+        },
+        "tournesol": {
+          "mm": null,
+          "passes": null,
+          "share": 0
+        }
+      },
+      "Bretagne": {
+        "ble-tendre": {
+          "mm": null,
+          "passes": null,
+          "share": 0
+        },
+        "colza": {
+          "mm": null,
+          "passes": null,
+          "share": 0
+        },
+        "feve": {
+          "mm": null,
+          "passes": null,
+          "share": 0
+        },
+        "mais": {
+          "mm": null,
+          "passes": null,
+          "share": 2.2
+        },
+        "orge": {
+          "mm": null,
+          "passes": null,
+          "share": 0
+        },
+        "pomme-de-terre": {
+          "mm": null,
+          "passes": null,
+          "share": 8.5
+        }
+      },
+      "Centre": {
+        "ble-dur": {
+          "mm": 39.8,
+          "passes": 1.4,
+          "share": 47.7
+        },
+        "ble-tendre": {
+          "mm": null,
+          "passes": null,
+          "share": 8
+        },
+        "colza": {
+          "mm": null,
+          "passes": null,
+          "share": 4.7
+        },
+        "feve": {
+          "mm": null,
+          "passes": null,
+          "share": 0.4
+        },
+        "lin": {
+          "mm": null,
+          "passes": null,
+          "share": 5.6
+        },
+        "mais": {
+          "mm": 125.5,
+          "passes": 5.1,
+          "share": 57.1
+        },
+        "orge": {
+          "mm": null,
+          "passes": null,
+          "share": 9.4
+        },
+        "pois": {
+          "mm": null,
+          "passes": null,
+          "share": 13.5
+        },
+        "pomme-de-terre": {
+          "mm": 172.7,
+          "passes": 6.3,
+          "share": 99.7
+        },
+        "tournesol": {
+          "mm": null,
+          "passes": null,
+          "share": 0.5
+        }
+      },
+      "Champagne-Ardenne": {
+        "ble-tendre": {
+          "mm": null,
+          "passes": null,
+          "share": 0
+        },
+        "colza": {
+          "mm": null,
+          "passes": null,
+          "share": 0.7
+        },
+        "feve": {
+          "mm": null,
+          "passes": null,
+          "share": 0
+        },
+        "mais": {
+          "mm": null,
+          "passes": null,
+          "share": 2.3
+        },
+        "orge": {
+          "mm": null,
+          "passes": null,
+          "share": 0
+        },
+        "pois": {
+          "mm": null,
+          "passes": null,
+          "share": 0
+        },
+        "pomme-de-terre": {
+          "mm": 205.5,
+          "passes": 8,
+          "share": 62.3
+        }
+      },
+      "Franche-Comté": {
+        "ble-tendre": {
+          "mm": null,
+          "passes": null,
+          "share": 0
+        },
+        "colza": {
+          "mm": null,
+          "passes": null,
+          "share": 0
+        },
+        "orge": {
+          "mm": null,
+          "passes": null,
+          "share": 0
+        },
+        "soja": {
+          "mm": null,
+          "passes": null,
+          "share": 0
+        }
+      },
+      "Haute-Normandie": {
+        "ble-tendre": {
+          "mm": null,
+          "passes": null,
+          "share": 0
+        },
+        "colza": {
+          "mm": null,
+          "passes": null,
+          "share": 0
+        },
+        "feve": {
+          "mm": null,
+          "passes": null,
+          "share": 0
+        },
+        "orge": {
+          "mm": null,
+          "passes": null,
+          "share": 0
+        },
+        "pois": {
+          "mm": null,
+          "passes": null,
+          "share": 0.9
+        },
+        "pomme-de-terre": {
+          "mm": null,
+          "passes": null,
+          "share": 2.3
+        }
+      },
+      "Languedoc-Roussillon": {
+        "ble-dur": {
+          "mm": null,
+          "passes": null,
+          "share": 2.4
+        },
+        "pois": {
+          "mm": null,
+          "passes": null,
+          "share": 2.1
+        },
+        "tournesol": {
+          "mm": null,
+          "passes": null,
+          "share": 7.3
+        }
+      },
+      "Lorraine": {
+        "ble-tendre": {
+          "mm": null,
+          "passes": null,
+          "share": 0
+        },
+        "colza": {
+          "mm": null,
+          "passes": null,
+          "share": 0
+        },
+        "lin": {
+          "mm": null,
+          "passes": null,
+          "share": 0
+        },
+        "mais": {
+          "mm": null,
+          "passes": null,
+          "share": 0
+        },
+        "orge": {
+          "mm": null,
+          "passes": null,
+          "share": 0
+        },
+        "pois": {
+          "mm": null,
+          "passes": null,
+          "share": 0
+        },
+        "tournesol": {
+          "mm": null,
+          "passes": null,
+          "share": 0
+        }
+      },
+      "Midi-Pyrénées": {
+        "ble-dur": {
+          "mm": null,
+          "passes": null,
+          "share": 3
+        },
+        "ble-tendre": {
+          "mm": null,
+          "passes": null,
+          "share": 5
+        },
+        "colza": {
+          "mm": null,
+          "passes": null,
+          "share": 7.1
+        },
+        "feve": {
+          "mm": null,
+          "passes": null,
+          "share": 0.7
+        },
+        "lin": {
+          "mm": null,
+          "passes": null,
+          "share": 0.8
+        },
+        "mais": {
+          "mm": 151.5,
+          "passes": 5.2,
+          "share": 57.9
+        },
+        "orge": {
+          "mm": null,
+          "passes": null,
+          "share": 1.5
+        },
+        "pois": {
+          "mm": null,
+          "passes": null,
+          "share": 4.7
+        },
+        "soja": {
+          "mm": 136.6,
+          "passes": 4.7,
+          "share": 62.7
+        },
+        "tournesol": {
+          "mm": null,
+          "passes": null,
+          "share": 0.7
+        }
+      },
+      "Nord-Pas-de-Calais": {
+        "ble-tendre": {
+          "mm": null,
+          "passes": null,
+          "share": 0
+        },
+        "colza": {
+          "mm": null,
+          "passes": null,
+          "share": 0
+        },
+        "feve": {
+          "mm": null,
+          "passes": null,
+          "share": 0
+        },
+        "mais": {
+          "mm": null,
+          "passes": null,
+          "share": 0
+        },
+        "orge": {
+          "mm": null,
+          "passes": null,
+          "share": 1
+        },
+        "pois": {
+          "mm": null,
+          "passes": null,
+          "share": 4.5
+        },
+        "pomme-de-terre": {
+          "mm": null,
+          "passes": null,
+          "share": 24.3
+        }
+      },
+      "Pays de la Loire": {
+        "ble-dur": {
+          "mm": null,
+          "passes": null,
+          "share": 19.2
+        },
+        "ble-tendre": {
+          "mm": null,
+          "passes": null,
+          "share": 4.5
+        },
+        "colza": {
+          "mm": null,
+          "passes": null,
+          "share": 0.4
+        },
+        "feve": {
+          "mm": null,
+          "passes": null,
+          "share": 8.3
+        },
+        "lin": {
+          "mm": null,
+          "passes": null,
+          "share": 5.8
+        },
+        "mais": {
+          "mm": 111.3,
+          "passes": 4,
+          "share": 24.4
+        },
+        "orge": {
+          "mm": null,
+          "passes": null,
+          "share": 0
+        },
+        "pois": {
+          "mm": null,
+          "passes": null,
+          "share": 10.9
+        },
+        "tournesol": {
+          "mm": null,
+          "passes": null,
+          "share": 0.3
+        }
+      },
+      "Picardie": {
+        "ble-tendre": {
+          "mm": null,
+          "passes": null,
+          "share": 3
+        },
+        "colza": {
+          "mm": null,
+          "passes": null,
+          "share": 0.7
+        },
+        "feve": {
+          "mm": null,
+          "passes": null,
+          "share": 0
+        },
+        "mais": {
+          "mm": null,
+          "passes": null,
+          "share": 2
+        },
+        "orge": {
+          "mm": null,
+          "passes": null,
+          "share": 0.9
+        },
+        "pois": {
+          "mm": null,
+          "passes": null,
+          "share": 2.6
+        },
+        "pomme-de-terre": {
+          "mm": 133.1,
+          "passes": 5.7,
+          "share": 41.6
+        }
+      },
+      "Poitou-Charentes": {
+        "ble-dur": {
+          "mm": null,
+          "passes": null,
+          "share": 21.3
+        },
+        "ble-tendre": {
+          "mm": null,
+          "passes": null,
+          "share": 3.1
+        },
+        "colza": {
+          "mm": null,
+          "passes": null,
+          "share": 1.4
+        },
+        "feve": {
+          "mm": null,
+          "passes": null,
+          "share": 2.9
+        },
+        "lin": {
+          "mm": null,
+          "passes": null,
+          "share": 0.4
+        },
+        "mais": {
+          "mm": 138.4,
+          "passes": 4.9,
+          "share": 31.6
+        },
+        "orge": {
+          "mm": null,
+          "passes": null,
+          "share": 6.7
+        },
+        "pois": {
+          "mm": null,
+          "passes": null,
+          "share": 3.5
+        },
+        "tournesol": {
+          "mm": null,
+          "passes": null,
+          "share": 3.4
+        }
+      },
+      "Provence-Alpes-Côte d'Azur": {
+        "ble-dur": {
+          "mm": null,
+          "passes": null,
+          "share": 8.9
+        }
+      },
+      "Rhône-Alpes": {
+        "ble-dur": {
+          "mm": 71.8,
+          "passes": 2.1,
+          "share": 35.1
+        },
+        "ble-tendre": {
+          "mm": null,
+          "passes": null,
+          "share": 8.2
+        },
+        "colza": {
+          "mm": null,
+          "passes": null,
+          "share": 3.9
+        },
+        "mais": {
+          "mm": 227.8,
+          "passes": 7,
+          "share": 36.1
+        },
+        "orge": {
+          "mm": null,
+          "passes": null,
+          "share": 1.3
+        },
+        "soja": {
+          "mm": 228.7,
+          "passes": 6.9,
+          "share": 34.2
+        },
+        "tournesol": {
+          "mm": null,
+          "passes": null,
+          "share": 17
+        }
+      },
+      "Île-de-France": {
+        "ble-tendre": {
+          "mm": null,
+          "passes": null,
+          "share": 0
+        },
+        "colza": {
+          "mm": null,
+          "passes": null,
+          "share": 0
+        },
+        "feve": {
+          "mm": null,
+          "passes": null,
+          "share": 0
+        },
+        "mais": {
+          "mm": null,
+          "passes": null,
+          "share": 2.7
+        },
+        "orge": {
+          "mm": null,
+          "passes": null,
+          "share": 4.7
+        },
+        "pois": {
+          "mm": null,
+          "passes": null,
+          "share": 1.6
+        },
+        "pomme-de-terre": {
+          "mm": 126.4,
+          "passes": 4.8,
+          "share": 74.1
+        }
+      }
+    },
+    "source": "https://agreste.agriculture.gouv.fr/agreste-web/disaron/Chd2009/detail/",
+    "year": 2017
+  },
+  "source": "https://agreste.agriculture.gouv.fr/agreste-web/disaron/Chd2413/detail/",
+  "year": 2021
+}

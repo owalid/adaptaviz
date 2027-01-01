@@ -1,23 +1,11 @@
-FROM node:14-alpine
-
-WORKDIR /home/app
-
-# RUN apk --no-cache add --update python make g++
-
-COPY docker-entrypoint.sh /usr/local/bin/
-
-RUN chmod +x /usr/local/bin/docker-entrypoint.sh
-
-ENTRYPOINT ["docker-entrypoint.sh"]
-
-ENV NODE_ENV=dev
-ENV BASE_API_URL="localhost:5000/api"
-ENV BASE_FRONT_URL="http://localhost:3000"
-ENV NUXT_HOST=0.0.0.0
-ENV HOST=0.0.0.0
-ENV NUXT_PORT=3000
-
-
-CMD ["yarn", "dev"]
-
+FROM node:22-alpine
+WORKDIR /app
+RUN chown node:node /app
+USER node
+COPY package.json package-lock.json ./
+RUN npm ci --no-fund --no-audit
+COPY vite.config.js ./
+COPY web ./web
+ENV NODE_ENV=development
 EXPOSE 3000
+CMD ["npm","run","dev","--","--host","0.0.0.0","--strictPort"]

@@ -1,0 +1,26 @@
+crop,id,label,flower_min,flower_max,g35_min,g35_max,g32_min,g32_max,offset_min,offset_max
+mais,G0,Très précoce,790,850,1570,1620,1650,1680,,
+mais,G1,Précoce,855,885,1630,1700,1700,1780,,
+mais,G2,Demi-précoce corné denté,865,930,1700,1760,1770,1820,,
+mais,G3,Demi-précoce denté,930,985,1750,1820,1810,1880,,
+mais,G4,Demi-tardif,975,1020,1820,1890,1880,1950,,
+mais,G5,Tardif à très tardif (G5–G6),1010,1060,1890,1950,1950,2050,,
+ble-tendre,filon,Filon,,,,,,,-4,-4
+ble-tendre,hydrock,Hydrock,,,,,,,-3,-3
+ble-tendre,pibrac,Pibrac,,,,,,,-2,-2
+ble-tendre,complice,Complice,,,,,,,-1,-1
+ble-tendre,lg-absalon,LG Absalon,,,,,,,0,0
+ble-tendre,rubisko,Rubisko,,,,,,,1,1
+ble-tendre,sophie-cs,Sophie CS,,,,,,,2,2
+ble-tendre,syllon,Syllon,,,,,,,3,3
+ble-tendre,chevignon,Chevignon,,,,,,,4,4
+ble-dur,rgt-fabionur,RGT Fabionur,,,,,,,-4,-3
+ble-dur,miradoux,Miradoux,,,,,,,0,0
+ble-dur,relief,Relief,,,,,,,1,1
+colza,hostine,Hostine,,,,,,,-5,-5
+colza,kws-miranos,KWS Miranos,,,,,,,-5,-5
+colza,kws-granos,KWS Granos,,,,,,,-1,-1
+colza,lg-austin,LG Austin,,,,,,,-1,-1
+colza,dk-exception,DK Exception,,,,,,,0,0
+colza,helypse,Helypse,,,,,,,3,3
+colza,hodysse,Hodysse,,,,,,,3,3

@@ -3,11 +3,11 @@ import express from 'express'
 import helmet from 'helmet'
 import { cloneDeep, findIndex } from 'lodash'
 import cors from 'cors'
-import smallRegions from '../static/data/small-regions'
-import scoresWithAnomaly1 from '../static/data/scores-with-anomaly-1'
-import scoresWithAnomaly2 from '../static/data/scores-with-anomaly-2'
-import scoresWithoutAnomaly1 from '../static/data/scores-without-anomaly-1'
-import scoresWithoutAnomaly2 from '../static/data/scores-without-anomaly-2'
+import smallRegions from '../../static/data/small-regions'
+import scoresWithAnomaly1 from '../../static/data/scores-with-anomaly-1'
+import scoresWithAnomaly2 from '../../static/data/scores-with-anomaly-2'
+import scoresWithoutAnomaly1 from '../../static/data/scores-without-anomaly-1'
+import scoresWithoutAnomaly2 from '../../static/data/scores-without-anomaly-2'
 
 // Create express instance
 const app = express()

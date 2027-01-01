@@ -1,63 +1,40 @@
 {
   "name": "adaptaviz",
-  "version": "1.0.0",
+  "version": "5.0.0",
+  "type": "module",
   "private": true,
+  "engines": {
+    "node": ">=22.12"
+  },
   "scripts": {
-    "dev": "nuxt",
-    "build": "nuxt build --modern=true",
-    "start": "nuxt start --modern=true",
-    "generate": "nuxt generate",
-    "lint:js": "eslint --ext \".js,.vue\" --ignore-path .gitignore .",
-    "lint:style": "stylelint \"**/*.{vue,css}\" --ignore-path .gitignore",
-    "lint": "yarn lint:js && yarn lint:style",
-    "test": "jest"
-  },
-  "lint-staged": {
-    "*.{js,vue}": "eslint",
-    "*.{css,vue}": "stylelint"
-  },
-  "optionalDependencies": {
-    "fsevents": "*"
+    "dev": "vite --port 3000",
+    "build": "vite build",
+    "start": "vite preview --port 3000",
+    "generate": "npm run build",
+    "test": "node --test tests/*.test.js",
+    "test:ui": "playwright test",
+    "data:map": "node scripts/regions.js",
+    "data:audit": "python3 scripts/audit_legacy.py",
+    "lint": "prettier --check 'web/src/**/*.{vue,css,js}' 'tests/*.js' 'scripts/*.js'",
+    "data:soil:90m": "python3 scripts/soil.py --download-tif && npm run data:validate && npm run data:quality",
+    "data:quality": "node scripts/quality.js",
+    "data:refresh": "python3 scripts/communes.py && python3 scripts/crops.py --verify-fao && python3 scripts/climate.py && python3 scripts/stress.py && python3 scripts/extremes.py && python3 scripts/soil.py && python3 scripts/cereobs.py --verify-sources && python3 scripts/irrigation.py && python3 scripts/agreste.py && python3 scripts/rpg.py --refresh && python3 scripts/daily.py && python3 scripts/restrictions.py && python3 scripts/varietes.py --verify-sources && npm run data:validate && npm run data:map && npm run data:quality && npm test && python3 -m unittest discover -s tests",
+    "data:validate": "node scripts/validate.js"
   },
   "dependencies": {
-    "@nuxtjs/axios": "^5.13.6",
-    "@nuxtjs/pwa": "^3.3.5",
-    "core-js": "^3.15.1",
-    "cors": "^2.8.5",
-    "express": "^4.17.1",
-    "helmet": "^6.0.0",
-    "leaflet": "^1.7.1",
-    "lodash": "^4.17.21",
-    "nuxt": "^2.15.7",
-    "nuxt-webfontloader": "^1.1.0",
-    "sass-loader": "10.1.1",
-    "vue2-leaflet": "^2.7.1",
-    "vuetify": "2.5.5"
+    "@fontsource-variable/alegreya": "6.0.3",
+    "@fontsource-variable/source-sans-3": "6.0.2",
+    "@lucide/vue": "1.98.0",
+    "d3-selection": "3.0.1",
+    "d3-zoom": "3.0.1",
+    "topojson-client": "3.1.0",
+    "vue": "3.5.49"
   },
   "devDependencies": {
-    "@babel/core": "^7.14.7",
-    "@babel/eslint-parser": "^7.14.7",
-    "@commitlint/cli": "^12.1.4",
-    "@commitlint/config-conventional": "^12.1.4",
-    "@fortawesome/fontawesome-free": "^6.1.1",
-    "@nuxtjs/eslint-config": "^6.0.1",
-    "@nuxtjs/eslint-module": "^3.0.2",
-    "@nuxtjs/stylelint-module": "^4.0.0",
-    "@nuxtjs/vuetify": "^1.12.1",
-    "@vue/test-utils": "^1.2.1",
-    "babel-core": "7.0.0-bridge.0",
-    "babel-jest": "^27.0.5",
-    "eslint": "^7.29.0",
-    "eslint-config-prettier": "^8.3.0",
-    "eslint-plugin-nuxt": "^2.0.0",
-    "eslint-plugin-vue": "^7.12.1",
-    "font-awesome": "4.7.0",
-    "jest": "^27.0.5",
-    "lint-staged": "^10.5.4",
-    "prettier": "^2.3.2",
-    "stylelint": "^13.13.1",
-    "stylelint-config-prettier": "^8.0.2",
-    "stylelint-config-standard": "^22.0.0",
-    "vue-jest": "^3.0.4"
+    "@playwright/test": "1.58.2",
+    "@vitejs/plugin-vue": "6.1.2",
+    "prettier": "3.10.3",
+    "topojson-server": "3.0.1",
+    "vite": "8.4.6"
   }
 }
